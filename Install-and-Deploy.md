@@ -7,7 +7,7 @@
 ##Installation
 * clone OwlVagrant repository
 * clone OwlServer repository to adjacent directory
-* copy data files from OwlVagrant-data.tgz to OwlVagrant/data
+* unpack data files from OwlVagrant-data.tgz to OwlVagrant/data
 * edit hosts file, add `192.168.50.4 staging.hoxtonowl.com`
 
 ##Deploy
